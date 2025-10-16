@@ -1,0 +1,81 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#game {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  text-align: center;
+  width: 360px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.pet-emoji {
+  font-size: 4rem;
+  margin: 10px 0;
+}
+
+.stats {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.progress {
+  height: 16px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+#hunger-bar { background: #ff7675; }
+#happiness-bar { background: #74b9ff; }
+#energy-bar { background: #55efc4; }
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#feedBtn { background-color: #ff7675; color: white; }
+#playBtn { background-color: #74b9ff; color: white; }
+#sleepBtn { background-color: #55efc4; color: white; }
+#resetBtn { background-color: #636e72; color: white; }
+
+#log {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: left;
+  height: 150px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
